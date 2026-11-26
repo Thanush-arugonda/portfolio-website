@@ -1,35 +1,53 @@
+# [Thanush Arugonda] | Portfolio Website
 
-# 🌐 Abdul Basit — Personal Portfolio
-
-Welcome to my **developer portfolio** built with **Next.js 15**, **Tailwind CSS**, and modern web tools. This site showcases my journey, skills, and projects — all wrapped in a sleek, animated, and responsive UI.
-
----
-## 📸 Screenshot
-
-![Homepage of Abdul Basit’s Portfolio](public/Website-overview.png)
----
-## 🚀 Live Demo
-
-🔗 [Visit Portfolio Website](https://abdul-basit-portfolio-website.vercel.app/)
+🌐 **Live site:** [https://yourname.dev]
+💼 **LinkedIn:** [https://www.linkedin.com/in/thanusharugonda/]
+📧 **Contact:** [thanusharugonda@gmail.com]
 
 ---
 
-## 🧠 Tech Stack
+## About Me
 
-- ⚡ **Framework**: [Next.js 15](https://nextjs.org/)
-- 🎨 **Styling**: [Tailwind CSS 3](https://tailwindcss.com/)
-- 💻 **TypeScript**: Fully typed components & utilities
-- 🧩 **Animations**: [Lottie React](https://www.npmjs.com/package/lottie-react)
-- 📧 **Contact**: [EmailJS](https://www.emailjs.com/) integration
-- 📦 **PWA Ready**: Uses [`@ducanh2912/next-pwa`](https://www.npmjs.com/package/@ducanh2912/next-pwa)
-- 🔐 **reCAPTCHA v3**: [Google reCAPTCHA](https://www.npmjs.com/package/react-google-recaptcha)
-- 🧠 **Icons**: [Lucide](https://lucide.dev/), [React Icons](https://react-icons.github.io/)
-- ✅ **Prettier + ESLint**: Enforced code style & formatting
-- 🧪 **Husky**: Git hooks for pre-commit checks
+I'm a Master's student in **Artificial Intelligence for Smart Sensors and Actuators** at **Technische Hochschule Deggendorf (Campus Cham)**, Germany. I'm interested in the point where machine learning meets real hardware: turning raw sensor data into models that run reliably on embedded and edge devices.
+
+**Currently looking for:**
+
+- Internship (Pflichtpraktikum / freiwilliges Praktikum), [duration, e.g. 6-12 months]
+- Werkstudent position, [20 hours/week]
+- Location: Germany, or remote/hybrid
+
+**Languages:** English ([B2]), German ([A2])
+
+## Skills
+
+- **Languages :** Python, [C++, Java, JavaScript]
+- **ML/AI :** PyTorch, TensorFlow, scikit-learn, Hugging Face, [LangChain, OpenCV]
+- **Data :** Pandas, NumPy, Matplotlib
+- **MLOps & Tools :** Git, Docker, [MLflow, FastAPI, AWS/GCP/Azure]
+- **Web :** [HTML, CSS, JavaScript / React / Next.js]
 
 ---
 
-## 📁 Folder Structure
+## Education
+
+- **Master's in AI for Smart Sensors and Actuators, Technische Hochshule Deggendorf**,
+  [2025] – [present]
+  Relevant courses: [Machine Learning, Deep Learning, Computer Vision, Robotics ...]
+
+- **Bachelor's in Computer Science Engineering, Mallareddy Institute of Technology and Science**,  
+   [2022] – [2024]
+  Relevant courses: [C, Data Structures, Machine Learning, Statistics, Linear Algebra, ...]
+
+---
+
+## About This Repository
+
+This repository contains the source code of my portfolio website.
+
+**Built with:** [e.g. React, Tailwind CSS, Vite]
+**Hosted on:** [GitHub Pages / Vercel / Netlify]
+
+## Folder Structure
 
 ```
 ghost-oo5-personal-portfolio-website/
@@ -47,65 +65,6 @@ ghost-oo5-personal-portfolio-website/
 
 ---
 
-## 🛠️ Getting Started
+## Contact
 
-### 1. Clone this repo
-
-```bash
-git clone https://github.com/your-username/your-portfolio.git
-cd your-portfolio
-```
-
-### 2. Install dependencies
-
-```bash
-pnpm install
-# or
-npm install
-# or
-yarn install
-```
-
-### 3. Run the development server
-
-```bash
-pnpm dev
-# or
-npm run dev
-```
-
-Then visit: [http://localhost:3000](http://localhost:3000)
-
----
-
-## 🧪 Environment Variables
-
-Copy `.env.example` and create `.env.local`:
-
-```env
-NEXT_PUBLIC_EMAILJS_SERVICE_ID=
-NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=
-NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=
-```
-
----
-
-## 📦 Deployment
-
-deployed  [here](https://abdul-basit-portfolio-website.vercel.app/)
-
----
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
-
----
-
-## 📬 Contact Me
-
-Got a project in mind or just want to say hi?
-
-📧 [rajaabdulbasit005@gmail.com](mailto:rajaabdulbasit005@gmail.com)  
-
-```
+I'm happy to hear about opportunities in AI/ML, whether internship, Werkstudent role, or a research collaboration. Feel free to reach out via email or LinkedIn.
